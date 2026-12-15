@@ -28,7 +28,7 @@ Me chamo Anderson Ramon, tenho 18 anos e natural do Rio Grande do Norte. Conclu√
 
 <p align="left">
   <a href="https://skillicons.dev" style="text-decoration: none;">
-    <img src="https://skillicons.dev/icons?i=git,rust,cs,dotnet,docker,postgres,vscode,linux" />
+    <img src="https://skillicons.dev/icons?i=rust,c,cs,dotnet,docker,postgres,git,neovim,linux" />
   </a> 
 </p>
 
