@@ -33,15 +33,17 @@ Me chamo Anderson Ramon, tenho 18 anos e natural do Rio Grande do Norte. Conclu√
 </p>
 
 ---
-
-<div>
-  <img align="center" height="200dm" src="https://github-stats-delta-dun.vercel.app/api/index/?username=andersonrrss&layout=compact&theme=tokyonight" >
-  
-  <img align="center" height="200dm" src="https://github-stats-delta-dun.vercel.app/api/top-langs?username=andersonrrss&layout=compact&theme=tokyonight" alt="Top Langs" />
-</div>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/andersonrrss/andersonrrss/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/andersonrrss/andersonrrss/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/andersonrrss/andersonrrss/output/github-contribution-grid-snake.svg">
-</picture>
+<table>
+  <tr>
+    <td>
+      <img height="200" src="https://github-stats-delta-dun.vercel.app/api/top-langs?username=andersonrrss&layout=compact&theme=tokyonight" alt="Top Langs" />
+    </td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/andersonrrss/andersonrrss/output/github-contribution-grid-snake-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/andersonrrss/andersonrrss/output/github-contribution-grid-snake.svg">
+        <img alt="snake" src="https://raw.githubusercontent.com/andersonrrss/andersonrrss/output/github-contribution-grid-snake.svg">
+      </picture>
+    </td>
+  </tr>
+</table>
